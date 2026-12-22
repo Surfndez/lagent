@@ -1,5 +1,5 @@
 astroid<3.0.0
-docutils==0.18.1
+docutils==0.23.1
 markdown>=3.4.0
 myst-nb
 # -e git+https://github.com/open-mmlab/pytorch_sphinx_theme.git#egg=pytorch_sphinx_theme

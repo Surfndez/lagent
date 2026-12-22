@@ -5,5 +5,5 @@ pillow
 python-pptx
 timeout_decorator
 torch
-transformers>=4.34,<=4.40
+transformers<=5.27.1,>=5.27.1
 vllm>=0.3.3
